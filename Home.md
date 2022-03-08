@@ -1,20 +1,20 @@
-# Follow
+# 👍 - Follow
 Paramètre(s) :
 - `username` : Pseudo du follower
 
-# Subscribe
+# 💯 - Subscribe
 Paramètre(s) :
 - `username` : Pseudo du subscriber
 - `isPrime` : Es un abonnement Prime
 - `isGift` : Es un cadeau
 - `recipient` : Receveur du cadeau
 
-# Donation
+# 💳 - Donation
 Paramètre(s) :
 - `username` : Pseudo du donateur
 - `amount ` : Montant de la donation
 
-# Raid
+# 💥 - Raid
 Paramètre(s) :
 - `username` : Pseudo de la personne qui a lancé le raid
 - `viewers ` : Nombre de viewers du raid
